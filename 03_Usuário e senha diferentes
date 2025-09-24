@@ -1,0 +1,7 @@
+usuario = input("digite o nome de usuario:")
+senha = input("digite a senha:")
+if senha ==usuario or usuario in senha:
+print("erro: a senha nao pode se igual ou conter o nome do usuario.")
+else:
+print("usuario e senha cadastrados com sucesso!")
+break

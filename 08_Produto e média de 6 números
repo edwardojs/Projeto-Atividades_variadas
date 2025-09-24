@@ -1,0 +1,11 @@
+numeros = []
+for i in range(6):
+    n = float(input(f"Digite o {i+1}º número: "))
+    numeros.append(n)
+
+produto = 1
+for n in numeros:
+    produto *= n
+
+media = sum(numeros) / 6
+print(f"Produto: {produto}, Média: {media}")

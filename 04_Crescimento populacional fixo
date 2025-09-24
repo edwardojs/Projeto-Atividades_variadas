@@ -1,0 +1,8 @@
+a = 90000
+b = 250000
+anos =0
+a < =b:
+a += a* 0.035
+b += b* 0.012
+anos += 1
+print(f" levara {anos} anos para a populacao da cidade A ultrapassar aou igualar a populacao da cidade B")

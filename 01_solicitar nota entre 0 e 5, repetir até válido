@@ -1,0 +1,5 @@
+nota = float(input("Digite uma nota entre 0 e 5: "))
+if 0 <= nota <= 5:
+     print(f"Nota válida: {nota}")
+else:
+     print("Erro! A nota deve estar entre 0 e 5. Tente novamente.")
